@@ -31,6 +31,7 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 16. 26 Des 2026 hari sabtu, membuat email warvida@proton.me
 17. 27 Des 2027 hari minggu, Paul Tudor Jones mengatakannya dengan paling tepat pada 1989:
 "Jangan berfokus pada cara menghasilkan uang; berfokuslah pada cara melindungi apa yang sudah kamu miliki."
+18. 29 Des 2027 hari selasa, wd 1 dolar di eth dan ekuitas 1600 cent.
 
    https://www.gutenberg.org/ebooks/4359 Pasar Uang Abstrak
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
